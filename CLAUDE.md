@@ -57,5 +57,9 @@ Website for ironik.xyz. It presents the timelike repos (`~/projects/timelike/`) 
   API fails, or the repo has no tags, those bits stay hidden.
 - Tags are managed by `timelike/code` (annotated `v0.<slices built>.<n>` until 1.0), not here. The
   tag pill shows the highest version, cut to 16 characters with the full tag on hover.
+- Solar Flow's repo is private: its `<li>` has no `data-repo`, and its name is not a link. Its copy was
+  approved by the Solar Flow project. Alarm resilience (re-arming across reboots, DST and time-zone
+  changes) is its feature 07 and isn't built, so don't claim it. Add "heat-map sync" only once Solar
+  Flow says feature 004 has merged.
 - The timelike project is mentored (`plan/`, `code/`, `bridge/`). This site is not. Don't run
   mentor or SpecSwarm workflows here.

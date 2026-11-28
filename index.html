@@ -50,7 +50,7 @@
     margin: 3rem 0 .5rem; font-weight: 600;
   }
   ul.projects { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
-  ul.projects li { padding: 1.1rem 0; border-bottom: 1px solid var(--rule); }
+  ul.projects > li { padding: 1.1rem 0; border-bottom: 1px solid var(--rule); }
   .name { font-weight: 650; }
   a.name { color: inherit; }
   a.status { color: var(--muted); text-decoration: none; }
@@ -64,6 +64,8 @@
   }
   .desc { margin: .75rem 0 0; color: var(--muted); }
   .desc p { margin: 0 0 .75rem; }
+  .desc ul { margin: 0 0 .75rem; padding-left: 1.25rem; }
+  .desc ul li { margin: .2rem 0; }
   .desc :last-child { margin-bottom: 0; }
   a { color: var(--accent); text-underline-offset: .18em; }
   footer { margin-top: 3.5rem; font-size: .9rem; color: var(--muted); }
@@ -109,6 +111,33 @@
         <p>Seven governing principles: Unaided completion · Every call concludes · Found where agents
         look · Reach only by grant · Wrong turns are recoverable · Claims are measured ·
         Harness-agnostic</p>
+      </div>
+    </li>
+    <li>
+      <span class="name">Solar Flow</span><span class="status">in development</span>
+      <div class="desc">
+        <p>A clock where solar noon is always 12:00.</p>
+        <p>Solar Flow is a personal Android app that tells the time by the sun rather than the clock.
+        Wherever you are, solar noon reads 12:00; civil time is a small note underneath. It shows solar
+        noon, sunrise, sunset and first and last light for your location, and sets alarms as
+        "sunset − 20 min" or "10:30 solar", which work out their time again each day as the days
+        lengthen and shorten. There's no server and no account: everything is computed on the phone.</p>
+        <p>In development: a personal tool, installed directly for now and not on the Play Store.</p>
+        <p>You might like this if…</p>
+        <ul>
+          <li>you plan your day around daylight rather than the clock: morning light, winding down as the
+          sun goes.</li>
+          <li>you want wake and wind-down reminders tied to sunrise and sunset, and don't want to re-set
+          them as the seasons change.</li>
+          <li>you photograph or film outdoors and want sunrise, sunset and twilight alarms that move with
+          the season on their own.</li>
+          <li>you hike, sail or work outside and need first and last light, at civil, nautical or
+          astronomical twilight.</li>
+          <li>you travel often and want the day shown in local solar time wherever you land, not the time
+          zone you left.</li>
+          <li>you live far enough north or south that day length swings hard, including days when the sun
+          doesn't rise or set.</li>
+        </ul>
       </div>
     </li>
   </ul>
